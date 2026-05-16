@@ -5,6 +5,8 @@
 
 Crowdsourced list of Canadian tech companies that are hiring Interns and Full Time New Grads for 2025 that are interested in tech, SWE, and related fields. Never too early to get started in your search! Thanks to [elaine-zheng](https://github.com/elaine-zheng/summer2020internships) who made a similar document for the US for formatting inspiration.
 
+> Looking for current Canada-wide postings beyond this 2025 list? [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) is a free daily-updated Canadian student and recent-grad job board for internships, co-ops, new-grad, junior, and entry-level roles across tech, finance, engineering, business, sciences, and more.
+
 To contribute:
 
 1.  Fork repository
