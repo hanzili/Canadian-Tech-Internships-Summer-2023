@@ -13,6 +13,11 @@ To contribute:
 
 > 💡 Want more help? Check out the `CONTRIBUTING.md` document for more information on how to contribute
 
+
+## Additional current Canada job-search resource
+
+For students using this 2025 list as a starting point, [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) is a free daily-updated Canadian student/recent-grad job board for software engineering internships, co-ops, new grad, junior, and entry-level roles. Hanzilla also has broader Canada pages for [internships/co-ops](https://jobs.hanzilla.co/internships/) and [new grad/junior roles](https://jobs.hanzilla.co/new-grad/).
+
 # 🎉 2025 Internship Applications
 
 <img width="761" alt="Intern Positions" src="https://github.com/user-attachments/assets/aff1baa0-bc49-48a6-b9be-75ab7bc2c193" />
